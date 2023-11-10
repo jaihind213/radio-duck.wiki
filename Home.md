@@ -1,3 +1,3 @@
 Welcome to the radio-duck wiki!
 
-Connect to duckdb over http
+Connect to a remote duckdb over http
